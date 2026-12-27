@@ -1,0 +1,15 @@
+{
+  "var": {
+    "days": 1004,
+    "breaches": 58,
+    "rate": 0.05776892430278884,
+    "p_value": 0.2698306576681435
+  },
+  "calm": {
+    "days": 1004,
+    "equal_volatility": 0.2217458828826015,
+    "calm_volatility": 0.13589549177339583,
+    "equal_yearly_return": 0.07811793552925961,
+    "calm_yearly_return": 0.11735458376894292
+  }
+}
